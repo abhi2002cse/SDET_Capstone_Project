@@ -1,0 +1,60 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+ 
+<!--
+    testng.xml — Wipro PST Capstone Test Suite
+    
+    EXECUTION ORDER:
+    TestNG runs the <test> blocks in the order listed here.
+    VerificationTest runs FIRST — if the site is down, we stop early.
+    
+   
+    
+    REPORT:
+    After run → open test-output/index.html in browser
+    You'll see 5 separate test groups, each with pass/fail counts.
+-->
+ 
+<suite name="Wipro PST Capstone - GUI Automation Suite" verbose="2" parallel="false">
+ 
+	 <listeners>
+	    <listener class-name="listeners.TestListener"/>
+	</listeners>
+
+    <!-- Run ORDER: Verification first (smoke test), then feature tests -->
+ 
+    <test name="1 - Smoke: Page Verification">
+        <classes>
+            <class name="tests.VerificationTest"/>
+        </classes>
+    </test>
+ 
+    <test name="2 - Form Fields (Text, Radio, Checkbox)">
+        <classes>
+            <class name="tests.FormFieldsTest"/>
+        </classes>
+    </test>
+ 
+    <test name="3 - Dropdowns (Country, Colors, Sorted List)">
+        <classes>
+            <class name="tests.DropdownTest"/>
+        </classes>
+    </test>
+ 
+    <test name="4 - Special Inputs (Date, Upload, Slider)">
+        <classes>
+            <class name="tests.SpecialInputsTest"/>
+        </classes>
+    </test>
+ 
+    <test name="5 - Alerts and Advanced Actions">
+        <classes>
+            <class name="tests.AlertsActionsTest"/>
+        </classes>
+    </test>
+ 
+  <test name="6 - ParaBank Registration and Login">
+        <classes>
+            <class name="testcases.ParaBankRegistrationTest"/>
+        </classes>
+    </test>
+</suite>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="23" passed="23" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-11T20:49:48 IST" name="Wipro PST Capstone - GUI Automation Suite" finished-at="2026-06-11T20:51:50 IST" duration-ms="122017">
+    <groups>
+    </groups>
+    <test started-at="2026-06-11T20:49:48 IST" name="1 - Smoke: Page Verification" finished-at="2026-06-11T20:49:56 IST" duration-ms="7905">
+      <class name="tests.VerificationTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.VerificationTest@60db1c0e]" started-at="2026-06-11T20:49:48 IST" name="setUp" finished-at="2026-06-11T20:49:55 IST" duration-ms="7122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testPageTitle()[pri:1, instance:tests.VerificationTest@60db1c0e]" started-at="2026-06-11T20:49:55 IST" name="testPageTitle" description="Verify the page title contains expected text" finished-at="2026-06-11T20:49:56 IST" duration-ms="41" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPageTitle -->
+        <test-method signature="testPageURL()[pri:2, instance:tests.VerificationTest@60db1c0e]" started-at="2026-06-11T20:49:56 IST" name="testPageURL" description="Verify the current page URL matches the expected URL" finished-at="2026-06-11T20:49:56 IST" duration-ms="11" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPageURL -->
+        <test-method signature="testKeyElementsVisible()[pri:3, instance:tests.VerificationTest@60db1c0e]" started-at="2026-06-11T20:49:56 IST" name="testKeyElementsVisible" description="Verify key form elements are visible on the page" finished-at="2026-06-11T20:49:56 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testKeyElementsVisible -->
+        <test-method signature="testCheckboxCount()[pri:4, instance:tests.VerificationTest@60db1c0e]" started-at="2026-06-11T20:49:56 IST" name="testCheckboxCount" description="Verify the page has exactly 7 day checkboxes" finished-at="2026-06-11T20:49:56 IST" duration-ms="103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckboxCount -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.VerificationTest@60db1c0e]" started-at="2026-06-11T20:49:56 IST" name="tearDown" finished-at="2026-06-11T20:49:56 IST" duration-ms="396" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.VerificationTest -->
+    </test> <!-- 1 - Smoke: Page Verification -->
+    <test started-at="2026-06-11T20:49:57 IST" name="2 - Form Fields (Text, Radio, Checkbox)" finished-at="2026-06-11T20:50:22 IST" duration-ms="25722">
+      <class name="tests.FormFieldsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormFieldsTest@3cce57c7]" started-at="2026-06-11T20:49:57 IST" name="setUp" finished-at="2026-06-11T20:50:03 IST" duration-ms="6244" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testTextFields()[pri:1, instance:tests.FormFieldsTest@3cce57c7]" started-at="2026-06-11T20:50:03 IST" name="testTextFields" description="Fill all text input fields with valid data" finished-at="2026-06-11T20:50:12 IST" duration-ms="8654" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testTextFields -->
+        <test-method signature="testRadioButton()[pri:2, instance:tests.FormFieldsTest@3cce57c7]" started-at="2026-06-11T20:50:12 IST" name="testRadioButton" description="Select Male radio button for Gender" finished-at="2026-06-11T20:50:14 IST" duration-ms="2213" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testRadioButton -->
+        <test-method signature="testCheckboxes()[pri:3, instance:tests.FormFieldsTest@3cce57c7]" started-at="2026-06-11T20:50:14 IST" name="testCheckboxes" description="Select Monday, Wednesday, Friday checkboxes" finished-at="2026-06-11T20:50:22 IST" duration-ms="8290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCheckboxes -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormFieldsTest@3cce57c7]" started-at="2026-06-11T20:50:22 IST" name="tearDown" finished-at="2026-06-11T20:50:22 IST" duration-ms="309" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.FormFieldsTest -->
+    </test> <!-- 2 - Form Fields (Text, Radio, Checkbox) -->
+    <test started-at="2026-06-11T20:50:22 IST" name="3 - Dropdowns (Country, Colors, Sorted List)" finished-at="2026-06-11T20:50:56 IST" duration-ms="33214">
+      <class name="tests.DropdownTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.DropdownTest@35b74c5c]" started-at="2026-06-11T20:50:22 IST" name="setUp" finished-at="2026-06-11T20:50:54 IST" duration-ms="31558" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testCountryDropdown()[pri:1, instance:tests.DropdownTest@35b74c5c]" started-at="2026-06-11T20:50:54 IST" name="testCountryDropdown" description="Select &#039;India&#039; from the Country dropdown" finished-at="2026-06-11T20:50:54 IST" duration-ms="492" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCountryDropdown -->
+        <test-method signature="testColorsDropdown()[pri:2, instance:tests.DropdownTest@35b74c5c]" started-at="2026-06-11T20:50:54 IST" name="testColorsDropdown" description="Select a color from the Colors dropdown by index" finished-at="2026-06-11T20:50:55 IST" duration-ms="263" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testColorsDropdown -->
+        <test-method signature="testSortedListDropdown()[pri:3, instance:tests.DropdownTest@35b74c5c]" started-at="2026-06-11T20:50:55 IST" name="testSortedListDropdown" description="Verify sorted list dropdown options are in alphabetical order" finished-at="2026-06-11T20:50:55 IST" duration-ms="603" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSortedListDropdown -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.DropdownTest@35b74c5c]" started-at="2026-06-11T20:50:55 IST" name="tearDown" finished-at="2026-06-11T20:50:56 IST" duration-ms="285" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.DropdownTest -->
+    </test> <!-- 3 - Dropdowns (Country, Colors, Sorted List) -->
+    <test started-at="2026-06-11T20:50:56 IST" name="4 - Special Inputs (Date, Upload, Slider)" finished-at="2026-06-11T20:51:18 IST" duration-ms="22419">
+      <class name="tests.SpecialInputsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.SpecialInputsTest@2ca923bb]" started-at="2026-06-11T20:50:56 IST" name="setUp" finished-at="2026-06-11T20:51:02 IST" duration-ms="6774" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testDateRangePicker()[pri:1, instance:tests.SpecialInputsTest@2ca923bb]" started-at="2026-06-11T20:51:02 IST" name="testDateRangePicker" description="Select date picker 1, date picker 2 and date range" finished-at="2026-06-11T20:51:05 IST" duration-ms="2348" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDateRangePicker -->
+        <test-method signature="testFileUpload()[pri:2, instance:tests.SpecialInputsTest@2ca923bb]" started-at="2026-06-11T20:51:05 IST" name="testFileUpload" description="Upload a file using the file input element" finished-at="2026-06-11T20:51:09 IST" duration-ms="4231" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testFileUpload -->
+        <test-method signature="testMultipleFileUpload()[pri:3, instance:tests.SpecialInputsTest@2ca923bb]" started-at="2026-06-11T20:51:09 IST" name="testMultipleFileUpload" description="Upload multiple files" finished-at="2026-06-11T20:51:13 IST" duration-ms="4156" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMultipleFileUpload -->
+        <test-method signature="testSlider()[pri:4, instance:tests.SpecialInputsTest@2ca923bb]" started-at="2026-06-11T20:51:13 IST" name="testSlider" description="Move the slider using drag and drop" finished-at="2026-06-11T20:51:18 IST" duration-ms="4428" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSlider -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.SpecialInputsTest@2ca923bb]" started-at="2026-06-11T20:51:18 IST" name="tearDown" finished-at="2026-06-11T20:51:18 IST" duration-ms="469" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.SpecialInputsTest -->
+    </test> <!-- 4 - Special Inputs (Date, Upload, Slider) -->
+    <test started-at="2026-06-11T20:51:18 IST" name="5 - Alerts and Advanced Actions" finished-at="2026-06-11T20:51:44 IST" duration-ms="25655">
+      <class name="tests.AlertsActionsTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AlertsActionsTest@77659b30]" started-at="2026-06-11T20:51:18 IST" name="setUp" finished-at="2026-06-11T20:51:22 IST" duration-ms="3447" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testSimpleAlert()[pri:1, instance:tests.AlertsActionsTest@77659b30]" started-at="2026-06-11T20:51:22 IST" name="testSimpleAlert" finished-at="2026-06-11T20:51:23 IST" duration-ms="1063" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSimpleAlert -->
+        <test-method signature="testConfirmationAlert()[pri:2, instance:tests.AlertsActionsTest@77659b30]" started-at="2026-06-11T20:51:23 IST" name="testConfirmationAlert" finished-at="2026-06-11T20:51:23 IST" duration-ms="91" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testConfirmationAlert -->
+        <test-method signature="testPromptAlert()[pri:3, instance:tests.AlertsActionsTest@77659b30]" started-at="2026-06-11T20:51:23 IST" name="testPromptAlert" finished-at="2026-06-11T20:51:23 IST" duration-ms="199" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPromptAlert -->
+        <test-method signature="testMouseHover()[pri:4, instance:tests.AlertsActionsTest@77659b30]" started-at="2026-06-11T20:51:23 IST" name="testMouseHover" description="Hover over Point Me button and verify menu items" finished-at="2026-06-11T20:51:25 IST" duration-ms="2318" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testMouseHover -->
+        <test-method signature="testDoubleClick()[pri:5, instance:tests.AlertsActionsTest@77659b30]" started-at="2026-06-11T20:51:25 IST" name="testDoubleClick" description="Double click a button and verify the result text changes" finished-at="2026-06-11T20:51:30 IST" duration-ms="4296" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDoubleClick -->
+        <test-method signature="testDragAndDrop()[pri:6, instance:tests.AlertsActionsTest@77659b30]" started-at="2026-06-11T20:51:30 IST" name="testDragAndDrop" description="Drag an element from source and drop it onto the target" finished-at="2026-06-11T20:51:30 IST" duration-ms="815" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testDragAndDrop -->
+        <test-method signature="testNewTab()[pri:7, instance:tests.AlertsActionsTest@77659b30]" started-at="2026-06-11T20:51:30 IST" name="testNewTab" description="Click New Tab button and verify new tab opens" finished-at="2026-06-11T20:51:38 IST" duration-ms="7639" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNewTab -->
+        <test-method signature="testPopupWindow()[pri:8, instance:tests.AlertsActionsTest@77659b30]" started-at="2026-06-11T20:51:38 IST" name="testPopupWindow" description="Click Popup Windows button and verify popup opens" finished-at="2026-06-11T20:51:43 IST" duration-ms="5159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testPopupWindow -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AlertsActionsTest@77659b30]" started-at="2026-06-11T20:51:43 IST" name="tearDown" finished-at="2026-06-11T20:51:44 IST" duration-ms="586" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.AlertsActionsTest -->
+    </test> <!-- 5 - Alerts and Advanced Actions -->
+    <test started-at="2026-06-11T20:51:44 IST" name="6 - ParaBank Registration and Login" finished-at="2026-06-11T20:51:50 IST" duration-ms="6450">
+      <class name="testcases.ParaBankRegistrationTest">
+        <test-method is-config="true" signature="setup()[pri:0, instance:testcases.ParaBankRegistrationTest@2f666ebb]" started-at="2026-06-11T20:51:44 IST" name="setup" finished-at="2026-06-11T20:51:45 IST" duration-ms="821" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyRegistrationAndLogin()[pri:0, instance:testcases.ParaBankRegistrationTest@2f666ebb]" started-at="2026-06-11T20:51:45 IST" name="verifyRegistrationAndLogin" finished-at="2026-06-11T20:51:50 IST" duration-ms="5372" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyRegistrationAndLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testcases.ParaBankRegistrationTest@2f666ebb]" started-at="2026-06-11T20:51:50 IST" name="tearDown" finished-at="2026-06-11T20:51:50 IST" duration-ms="251" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testcases.ParaBankRegistrationTest -->
+    </test> <!-- 6 - ParaBank Registration and Login -->
+  </suite> <!-- Wipro PST Capstone - GUI Automation Suite -->
+</testng-results>
